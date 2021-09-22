@@ -1,9 +1,9 @@
 <ul>
   <li>[[Home]]</li>
-  <li>[[Configuration-Tutorial]]
+  <li>[[Configuration Tutorial]]
     <ul>
-      <li>Sub-page one</li>
-      <li>Sub-page two</li>
+      <li>[[Setting Up VirusTotal]]</li>
+      <li>[[Setting Up IPQualityScore]]</li>
     </ul>
   </li>
 </ul>
