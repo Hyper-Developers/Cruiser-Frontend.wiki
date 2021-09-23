@@ -4,7 +4,7 @@ To use Cruiser's VirusTotal integration, you need a VirusTotal API key. This gui
 
 ### Step 1: Creating a VirusTotal Account
 
-Go to [VirusTotal's Sign Up Page](https://www.virustotal.com/gui/join-us) and follow the instructions given. You must accept their [Terms of Service](https://support.virustotal.com/hc/en-us/articles/115002145529-Terms-of-Service) and [Privacy Policy](https://support.virustotal.com/hc/en-us/articles/115002168385-Privacy-Policy).
+Go to [VirusTotal's Sign Up Page](https://www.virustotal.com/gui/join-us) and follow the instructions given. You will need to accept their [Terms of Service](https://support.virustotal.com/hc/en-us/articles/115002145529-Terms-of-Service) and [Privacy Policy](https://support.virustotal.com/hc/en-us/articles/115002168385-Privacy-Policy).
 
 ### Step 2: Get your VirusTotal Key
 
